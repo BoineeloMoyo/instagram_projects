@@ -14,3 +14,10 @@
 </div>
 
 Hi, I'm **Boi**, a data scientist and geoinformatics professional. I document my coding journey on Instagram, and this repo is where the links live: data science, data engineering, SQL, machine learning, geospatial work and the habits that make you a better engineer.
+
+## Why this exists
+
+A 30 second reel can spark the idea, but it can't hold the roadmap. So every time I post one, the full version lands here: the links, the learning order, and the reasoning behind each pick.
+
+> **You don't need more tutorials. You need one good resource and the discipline to finish it.**
+> Pick one guide. Give it an hour a day. Ship something you can show.
