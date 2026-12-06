@@ -11,6 +11,8 @@
 [![Last commit](https://img.shields.io/github/last-commit/BoineeloMoyo/instagram_projects?style=flat-square&color=2BB3A8&label=last%20drop)](https://github.com/BoineeloMoyo/instagram_projects/commits/main)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1E2A38?style=flat-square)](LICENSE)
 
+[**Library**](#the-library) · [**Paths**](#pick-your-path) · [**Projects**](#build-something-real) · [**Numbers**](#by-the-numbers) · [**Scripts**](#code-from-the-reels) · [**Contribute**](#help-keep-it-sharp)
+
 </div>
 
 Hi, I'm **Boi**, a data scientist and geoinformatics professional. I document my coding journey on Instagram, and this repo is where the links live: data science, data engineering, SQL, machine learning, geospatial work and the habits that make you a better engineer.
