@@ -104,3 +104,23 @@ Ten portfolio projects on real, messy data, each ending in a decision someone ca
 </table>
 
 </details>
+
+<details>
+<summary><b>🗺️ Geoinformatics projects</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="50%"><a href="Links/geoinformaticd%20projects.md#1-flood-mapping-with-sar--deep-learning"><img src="assets/01-flood-mapping.svg" alt="Flood mapping with SAR and deep learning"></a></td>
+<td width="50%"><a href="Links/geoinformaticd%20projects.md#2-urban-heat-risk"><img src="assets/02-urban-heat.svg" alt="Urban heat risk"></a></td>
+</tr>
+<tr>
+<td><a href="Links/geoinformaticd%20projects.md#3-drought--crop-stress-early-warning"><img src="assets/03-drought-crop-stress.svg" alt="Drought and crop stress early warning"></a></td>
+<td><a href="Links/geoinformaticd%20projects.md#4-air-pollution-exposure"><img src="assets/04-air-pollution.svg" alt="Air pollution exposure"></a></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><a href="Links/geoinformaticd%20projects.md#5-healthcare-accessibility"><img src="assets/05-healthcare-access.svg" alt="Healthcare accessibility" width="50%"></a></td>
+</tr>
+</table>
+
+</details>
