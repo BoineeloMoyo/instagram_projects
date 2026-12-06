@@ -124,3 +124,16 @@ Ten portfolio projects on real, messy data, each ending in a decision someone ca
 </table>
 
 </details>
+
+## By the numbers
+
+**13 guides · 81 curated links · 14 project briefs · 0 paywalls to get started**
+
+```mermaid
+pie showData
+    title Where the 81 links take you
+    "YouTube videos" : 20
+    "GitHub repos" : 16
+    "Free courses" : 13
+    "Datasets, docs & primary sources" : 32
+```
