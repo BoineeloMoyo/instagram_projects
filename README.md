@@ -176,3 +176,10 @@ The [`Scripts/`](Scripts) folder holds the code behind some of the visuals.
 3. **Block one hour a day.** Two 30-minute sessions work too.
 4. **Build in public.** Put your project in its own repo with a proper README.
 5. **Tag [@codewithboi](https://www.instagram.com/codewithboi)** when you ship. I love seeing what you build.
+
+## Help keep it sharp
+
+Found a gem that belongs here, or a link that stopped working?
+
+[![Suggest a resource](https://img.shields.io/badge/💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
+[![Report a broken link](https://img.shields.io/badge/🔗_Report_a_broken_link-1E2A38?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=broken-link.yml)
