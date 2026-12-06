@@ -58,3 +58,25 @@ Came from a reel? Find your guide below. Every file lives in [`Links/`](Links). 
 | | [Data Structures & Algorithms](Links/data_structures.md) | 6 open-source repos and a learning order | 4 min |
 | | [Git & GitHub](Links/git_versioning.md) | 5 channels, beginner to team workflows | 4 min |
 | 📰 **Tech News** | [EU Tech News: Week 35](Links/EU_tech_news_week35.md) | The stories, with primary sources | 4 min |
+
+## Pick your path
+
+Not sure where to start? Choose the role you're aiming for and follow the guides in order.
+
+```mermaid
+flowchart TD
+    Q{"🎯 What do you<br/>want to become?"}
+
+    Q -->|Data Analyst| A1["SQL Joins"] --> A2["Flourish Charts"] --> A3["4 Projects for 2027"]
+    Q -->|Data Engineer| E1["Git & GitHub"] --> E2["Data Engineering Guide"] --> E3["5 Free DE Resources"]
+    Q -->|Data Scientist / ML| S1["Data Science Roadmap"] --> S2["6 ML Repos"] --> S3["5 Projects That Get You Hired"]
+    Q -->|Geospatial| G1["Git & GitHub"] --> G2["Flourish Charts"] --> G3["5 Geoinformatics Projects"]
+    Q -->|Software Engineer| W1["Data Structures"] --> W2["7 Coding Patterns"] --> W3["Git & GitHub"]
+
+    classDef q fill:#1E2A38,stroke:#1E2A38,color:#fff;
+    classDef step fill:#2BB3A8,stroke:#1E2A38,color:#fff;
+    classDef goal fill:#FFE08A,stroke:#1E2A38,color:#1E2A38;
+    class Q q;
+    class A1,A2,E1,E2,S1,S2,G1,G2,W1,W2 step;
+    class A3,E3,S3,G3,W3 goal;
+```
