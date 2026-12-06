@@ -168,3 +168,11 @@ The [`Scripts/`](Scripts) folder holds the code behind some of the visuals.
 
 > [!TIP]
 > The isochrone script needs a free [openrouteservice API key](https://openrouteservice.org/dev/#/signup). Put your own key in `api_key` before you run it.
+
+## How to get the most out of it
+
+1. **⭐ Star this repo** so you can find it again when the reel is gone from your feed.
+2. **Pick one guide.** Not three. Finishing one beats starting five.
+3. **Block one hour a day.** Two 30-minute sessions work too.
+4. **Build in public.** Put your project in its own repo with a proper README.
+5. **Tag [@codewithboi](https://www.instagram.com/codewithboi)** when you ship. I love seeing what you build.
