@@ -141,10 +141,6 @@ pie showData
     "Datasets, docs & primary sources" : 32
 ```
 
-<details>
-<summary><b>📅 Drop history</b></summary>
-<br>
-
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'cScale0': '#2BB3A8', 'cScaleLabel0': '#ffffff', 'cScale1': '#FFE08A', 'cScaleLabel1': '#1E2A38', 'cScale2': '#2BB3A8', 'cScaleLabel2': '#ffffff', 'cScale3': '#FFE08A', 'cScaleLabel3': '#1E2A38', 'cScale4': '#2BB3A8', 'cScaleLabel4': '#ffffff', 'cScale5': '#FFE08A', 'cScaleLabel5': '#1E2A38', 'cScale6': '#1E2A38', 'cScaleLabel6': '#ffffff'}}}%%
 timeline
@@ -157,8 +153,6 @@ timeline
     Sep 2026 : 6 ML Repos
     Nov 2026 : 5 Free DE Resources : 5 Data Science Projects : 5 Geoinformatics Projects
 ```
-
-</details>
 
 ## Code from the reels
 
