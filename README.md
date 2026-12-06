@@ -80,3 +80,27 @@ flowchart TD
     class A1,A2,E1,E2,S1,S2,G1,G2,W1,W2 step;
     class A3,E3,S3,G3,W3 goal;
 ```
+
+## Build something real
+
+Ten portfolio projects on real, messy data, each ending in a decision someone can act on. Click a card to open its build plan.
+
+<details open>
+<summary><b>🧪 Data science projects</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="50%"><a href="Links/data_science_projects_with_data.md#1-fraud-detection"><img src="assets/01-fraud-detection.svg" alt="Fraud detection"></a></td>
+<td width="50%"><a href="Links/data_science_projects_with_data.md#2-complaint-triage--retrieval"><img src="assets/02-complaint-triage.svg" alt="Complaint triage and retrieval"></a></td>
+</tr>
+<tr>
+<td><a href="Links/data_science_projects_with_data.md#3-fashion-recommender"><img src="assets/03-fashion-recommendations.svg" alt="Fashion recommender"></a></td>
+<td><a href="Links/data_science_projects_with_data.md#4-retention-risk"><img src="assets/04-retention-risk.svg" alt="Retention risk"></a></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><a href="Links/data_science_projects_with_data.md#5-bike-demand-forecasting"><img src="assets/05-bike-demand.svg" alt="Bike demand forecasting" width="50%"></a></td>
+</tr>
+</table>
+
+</details>
