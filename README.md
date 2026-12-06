@@ -41,18 +41,18 @@ flowchart LR
 
 ## The library
 
-Came from a reel? Find your guide below. Every file lives in [`Links/`](Links).
+Came from a reel? Find your guide below. Every file lives in [`Links/`](Links). `NEW` marks the latest drops.
 
 | Track | Guide | What you get | Read |
 |---|---|---|:---:|
-| 🧪 **Data Science & ML** | [5 Data Projects That Actually Get You Hired](Links/data_science_projects_with_data.md) | 5 end-to-end projects on real, messy data | 7 min |
+| 🧪 **Data Science & ML** | [5 Data Projects That Actually Get You Hired](Links/data_science_projects_with_data.md) `NEW` | 5 end-to-end projects on real, messy data | 7 min |
 | | [4 Data Projects That Will Get You Hired in 2027](Links/5_data_projects.md) | EDA, A/B testing, Databricks and SQL builds | 6 min |
 | | [6 GitHub Repos That Teach ML](Links/6-github-repos-that-teach-ml.md) | Free courses from Microsoft, NVIDIA and Google | 5 min |
 | | [Data Science Roadmap](Links/Data_Science_Roadmap.md) | 13 free courses, Python to TensorFlow | 1 min |
 | 🏗️ **Data Engineering & SQL** | [Data Engineering & Pipelines Guide](Links/data_engineering.md) | 5 videos in a set learning order | 4 min |
-| | [5 Free Data Engineering Resources](Links/data-engineering-resources.md) | Handbook, Zoomcamp, Kleppmann, newsletters | 4 min |
+| | [5 Free Data Engineering Resources](Links/data-engineering-resources.md) `NEW` | Handbook, Zoomcamp, Kleppmann, newsletters | 4 min |
 | | [Database Relations & SQL Joins](Links/database_relations.md) | 4 visual explainers for joins | 2 min |
-| 🗺️ **Geo & Data Viz** | [5 Geoinformatics Projects](Links/geoinformaticd%20projects.md) | Floods, heat, drought, air and access | 8 min |
+| 🗺️ **Geo & Data Viz** | [5 Geoinformatics Projects](Links/geoinformaticd%20projects.md) `NEW` | Floods, heat, drought, air and access | 8 min |
 | | [Flourish Charts, No Code](Links/flourish_roadmap.md) | 7 steps to an interactive chart | 2 min |
 | 🧠 **Engineering Craft** | [7 Coding Patterns From Senior Engineers](Links/7_coding_patterns.md) | Before/after TypeScript you can apply today | 9 min |
 | | [Data Structures & Algorithms](Links/data_structures.md) | 6 open-source repos and a learning order | 4 min |
