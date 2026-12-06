@@ -132,6 +132,7 @@ Ten portfolio projects on real, messy data, each ending in a decision someone ca
 **13 guides · 81 curated links · 14 project briefs · 0 paywalls to get started**
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'pie1': '#2BB3A8', 'pie2': '#FFE08A', 'pie3': '#77AEB2', 'pie4': '#FF6B6B', 'pieStrokeColor': '#ffffff', 'pieSectionTextColor': '#1E2A38', 'pieOpacity': '1'}}}%%
 pie showData
     title Where the 81 links take you
     "YouTube videos" : 20
@@ -145,6 +146,7 @@ pie showData
 <br>
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'cScale0': '#2BB3A8', 'cScaleLabel0': '#ffffff', 'cScale1': '#FFE08A', 'cScaleLabel1': '#1E2A38', 'cScale2': '#2BB3A8', 'cScaleLabel2': '#ffffff', 'cScale3': '#FFE08A', 'cScaleLabel3': '#1E2A38', 'cScale4': '#2BB3A8', 'cScaleLabel4': '#ffffff', 'cScale5': '#FFE08A', 'cScaleLabel5': '#1E2A38', 'cScale6': '#1E2A38', 'cScaleLabel6': '#ffffff'}}}%%
 timeline
     title When each guide landed
     May 2025 : Flourish Charts : Data Science Roadmap
