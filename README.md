@@ -183,3 +183,22 @@ Found a gem that belongs here, or a link that stopped working?
 
 [![Suggest a resource](https://img.shields.io/badge/💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
 [![Report a broken link](https://img.shields.io/badge/🔗_Report_a_broken_link-1E2A38?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=broken-link.yml)
+
+---
+
+<div align="center">
+
+**Built with**
+
+![Python](https://img.shields.io/badge/Python-1E2A38?style=flat-square&logo=python&logoColor=FFE08A)
+![R](https://img.shields.io/badge/R-1E2A38?style=flat-square&logo=r&logoColor=FFE08A)
+![SQL](https://img.shields.io/badge/SQL-1E2A38?style=flat-square&logo=postgresql&logoColor=FFE08A)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E2A38?style=flat-square&logo=javascript&logoColor=FFE08A)
+![HTML](https://img.shields.io/badge/HTML%20%26%20CSS-1E2A38?style=flat-square&logo=html5&logoColor=FFE08A)
+![Quarto](https://img.shields.io/badge/Quarto-1E2A38?style=flat-square&logo=quarto&logoColor=FFE08A)
+![Git](https://img.shields.io/badge/Git-1E2A38?style=flat-square&logo=git&logoColor=FFE08A)
+![GIS](https://img.shields.io/badge/GIS-1E2A38?style=flat-square&logo=qgis&logoColor=FFE08A)
+
+Made with ☕ by **Boi** · Follow [@codewithboi](https://www.instagram.com/codewithboi) for the next drop · [MIT License](LICENSE)
+
+</div>
