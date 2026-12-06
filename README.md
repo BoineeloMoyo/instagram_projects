@@ -21,3 +21,20 @@ A 30 second reel can spark the idea, but it can't hold the roadmap. So every tim
 
 > **You don't need more tutorials. You need one good resource and the discipline to finish it.**
 > Pick one guide. Give it an hour a day. Ship something you can show.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["🎬 Watch a reel<br/>on @codewithboi"] --> B["💬 Comment<br/>the keyword"]
+    B --> C["📩 Get the link<br/>in your DMs"]
+    C --> D["📖 Open the guide<br/>in Links/"]
+    D --> E["🛠️ Build it"]
+    E --> F["🚀 Ship it and<br/>tag @codewithboi"]
+    F -. "next reel" .-> A
+
+    classDef teal fill:#2BB3A8,stroke:#1E2A38,color:#fff;
+    classDef sun fill:#FFE08A,stroke:#1E2A38,color:#1E2A38;
+    class A,B,C,D teal;
+    class E,F sun;
+```
