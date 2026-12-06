@@ -137,3 +137,21 @@ pie showData
     "Free courses" : 13
     "Datasets, docs & primary sources" : 32
 ```
+
+<details>
+<summary><b>📅 Drop history</b></summary>
+<br>
+
+```mermaid
+timeline
+    title When each guide landed
+    May 2025 : Flourish Charts : Data Science Roadmap
+    May 2026 : SQL Joins
+    Jun 2026 : 7 Coding Patterns : Data Engineering Guide
+    Jul 2026 : Data Structures : Git & GitHub
+    Aug 2026 : 4 Projects for 2027 : EU Tech News Week 35
+    Sep 2026 : 6 ML Repos
+    Nov 2026 : 5 Free DE Resources : 5 Data Science Projects : 5 Geoinformatics Projects
+```
+
+</details>
