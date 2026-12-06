@@ -1,0 +1,45 @@
+name: 💡 Suggest a resource
+description: Know a free resource that deserves a spot in one of the guides?
+title: "[Resource]: "
+labels: ["resource suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping the community. Only **free** resources (or ones with a solid free tier) make the cut.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: Which track does it belong to?
+      options:
+        - Data Science & ML
+        - Data Engineering & SQL
+        - Geo & Data Viz
+        - Engineering Craft
+        - Tech News
+        - Something new
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - All levels
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it worth someone's time?
+      description: One or two sentences. What did it teach you that others don't?
+    validations:
+      required: true

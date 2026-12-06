@@ -1,0 +1,18 @@
+name: 🔗 Report a broken link
+description: A link in one of the guides is dead or points somewhere unexpected.
+title: "[Broken link]: "
+labels: ["broken link"]
+body:
+  - type: input
+    id: guide
+    attributes:
+      label: Which guide?
+      placeholder: Links/data_engineering.md
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The broken link
+    validations:
+      required: true
