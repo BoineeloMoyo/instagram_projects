@@ -155,3 +155,16 @@ timeline
 ```
 
 </details>
+
+## Code from the reels
+
+The [`Scripts/`](Scripts) folder holds the code behind some of the visuals.
+
+| Script | Language | What it makes |
+|---|---|---|
+| [`Isochromes_BS.R`](Scripts/Isochromes_BS.R) | R · `sf` · `leaflet` · openrouteservice | Travel-time isochrones: an interactive 1-hour cycling catchment map, a static version, and a panel comparing travel modes |
+| [`sunburst.R`](Scripts/sunburst.R) | R · `echarts4r` | A hierarchical sunburst chart with a custom teal palette |
+| [`scrolling.html`](Scripts/scrolling.html) | HTML · CSS | A phone-sized, scrolling "Coding Still Matters" reel built entirely in the browser |
+
+> [!TIP]
+> The isochrone script needs a free [openrouteservice API key](https://openrouteservice.org/dev/#/signup). Put your own key in `api_key` before you run it.
