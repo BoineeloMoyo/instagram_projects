@@ -234,7 +234,7 @@ The same server works everywhere. Only the config location changes.
 
 ---
 
-## 🔒 Before you install anything
+## Before you install anything
 
 - [ ] **Read the repo.** An MCP server runs code on your machine with your permissions.
 - [ ] **Start read-only** for infrastructure (Portainer, Synapse, Tailscale), then unlock writes when you trust it.
