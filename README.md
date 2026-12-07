@@ -10,6 +10,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@codewithboi-833AB4?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/codewithboi)
 [![Last commit](https://img.shields.io/github/last-commit/BoineeloMoyo/instagram_projects?style=flat-square&color=2BB3A8&label=last%20drop)](https://github.com/BoineeloMoyo/instagram_projects/commits/main)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1E2A38?style=flat-square)](LICENSE)
+[![Links checked](https://img.shields.io/github/actions/workflow/status/BoineeloMoyo/instagram_projects/link-check.yml?branch=main&style=flat-square&label=links&color=2BB3A8)](https://github.com/BoineeloMoyo/instagram_projects/actions/workflows/link-check.yml)
 
 [**Library**](#the-library) · [**Paths**](#pick-your-path) · [**Projects**](#build-something-real) · [**Numbers**](#by-the-numbers) · [**Scripts**](#code-from-the-reels) · [**Contribute**](#help-keep-it-sharp)
 
