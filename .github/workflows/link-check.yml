@@ -1,0 +1,43 @@
+name: Link check
+
+# The guides are live Instagram CTAs, so a dead link is a broken promise.
+# Check every Monday, on any Markdown change, and on demand.
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  push:
+    branches: [main]
+    paths: ["**/*.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Sites that block bots or sit behind paywalls are skipped to avoid false alarms.
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200,206,429
+            --exclude 'lnkd\.in|linkedin\.com|instagram\.com|ft\.com|reuters\.com|coursya\.com'
+            './**/*.md'
+          output: ./lychee/report.md
+          fail: false
+
+      - name: Open an issue on the scheduled run if links broke
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name == 'schedule'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "🔗 Weekly link check found broken links"
+          content-filepath: ./lychee/report.md
+          labels: broken link
