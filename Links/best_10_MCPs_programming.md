@@ -1,6 +1,6 @@
 # 10 MCP Servers Every Dev Should Know
 
-![10 MCP servers connected to your agent](assets/hero.svg)
+![10 MCP servers connected to your agent](/assets/hero.svg)
 
 > Your AI agent is only as useful as what it can reach.
 > These ten connect it to your browser, your codebase, your tickets, your containers and your network.
@@ -28,7 +28,7 @@
 
 ## How to connect any MCP to Claude Code
 
-![Connect an MCP server to Claude Code in 4 steps](assets/connect-claude-code.svg)
+![Connect an MCP server to Claude Code in 4 steps](/assets/connect-claude-code.svg)
 
 ```bash
 # Local server (stdio): everything after -- is the command that starts it
