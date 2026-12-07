@@ -60,7 +60,7 @@ Came from a reel? Find your guide below. Every file lives in [`Links/`](Links). 
 | 🧠 **Engineering Craft** | [7 Coding Patterns From Senior Engineers](Links/7_coding_patterns.md) | Before/after TypeScript you can apply today | 9&nbsp;min |
 | | [Data Structures & Algorithms](Links/data_structures.md) | 6 open-source repos and a learning order | 4&nbsp;min |
 | | [Git & GitHub](Links/git_versioning.md) | 5 channels, beginner to team workflows | 4&nbsp;min |
-| 📰 **Tech News** | [EU Tech News: Week 35](Links/EU_tech_news_week35.md) | The stories, with primary sources | 4&nbsp;min |
+| 
 
 ## Pick your path
 
@@ -180,7 +180,7 @@ The [`Scripts/`](Scripts) folder holds the code behind some of the visuals.
 
 Found a gem that belongs here, or a link that stopped working?
 
-[![Suggest a resource](https://img.shields.io/badge/💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
+[![Suggest a resource](https://img.shields.io/badge💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
 [![Report a broken link](https://img.shields.io/badge/🔗_Report_a_broken_link-1E2A38?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=broken-link.yml)
 
 ---
