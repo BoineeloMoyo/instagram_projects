@@ -13,16 +13,16 @@
 
 | # | Server | Superpower | Runs | Official? | Needs |
 |---|--------|-----------|------|-----------|-------|
-| 1 | [Chrome DevTools](#1-chrome-devtools-mcp) | Debug a live browser: console, network, perf | 💻 Local | ✅ Google | Node.js, Chrome |
-| 2 | [Serena](#2-serena) | Symbol-level navigation + editing | 💻 Local | ✅ Oraios | uv |
-| 3 | [Semble](#3-semble) | Semantic code search, far fewer tokens | 💻 Local | ✅ MinishLab | uv |
-| 4 | [code-review-graph](#4-code-review-graph) | Knowledge graph + blast radius | 💻 Local | Community | Python 3.10+ |
-| 5 | [Linear](#5-linear) | Read and update issues from your editor | ☁️ Hosted | ✅ Linear | OAuth |
-| 6 | [Filesystem](#6-filesystem) | Scoped, read-only-capable file access | 💻 Local | ✅ MCP reference | Node.js |
-| 7 | [Portainer](#7-portainer) | Docker + Kubernetes by chat | 💻 Local → your Portainer | ✅ Portainer | uv, API key |
-| 8 | [Synapse](#8-synapse) | Homelab ops: Docker + SSH across hosts | 💻 Local → your hosts | Community | SSH access |
-| 9 | [Tailscale](#9-tailscale) | Devices, ACLs and keys of your tailnet | 💻 Local → Tailscale API | Community | API key |
-| 10 | [Sequential Thinking](#10-sequential-thinking) | Step-by-step reasoning tool | 💻 Local | ✅ MCP reference | Node.js 24+ |
+| 1 | [Chrome DevTools](#1-chrome-devtools-mcp) | Debug a live browser: console, network, perf |  Local | ✅ Google | Node.js, Chrome |
+| 2 | [Serena](#2-serena) | Symbol-level navigation + editing |  Local | ✅ Oraios | uv |
+| 3 | [Semble](#3-semble) | Semantic code search, far fewer tokens |  Local | ✅ MinishLab | uv |
+| 4 | [code-review-graph](#4-code-review-graph) | Knowledge graph + blast radius |  Local | Community | Python 3.10+ |
+| 5 | [Linear](#5-linear) | Read and update issues from your editor |  Hosted | ✅ Linear | OAuth |
+| 6 | [Filesystem](#6-filesystem) | Scoped, read-only-capable file access |  Local | ✅ MCP reference | Node.js |
+| 7 | [Portainer](#7-portainer) | Docker + Kubernetes by chat |  Local → your Portainer | ✅ Portainer | uv, API key |
+| 8 | [Synapse](#8-synapse) | Homelab ops: Docker + SSH across hosts | Local → your hosts | Community | SSH access |
+| 9 | [Tailscale](#9-tailscale) | Devices, ACLs and keys of your tailnet |  Local → Tailscale API | Community | API key |
+| 10 | [Sequential Thinking](#10-sequential-thinking) | Step-by-step reasoning tool |  Local | ✅ MCP reference | Node.js 24+ |
 
 ---
 
