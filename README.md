@@ -77,7 +77,7 @@ flowchart TD
 
 Found a gem that belongs here, or a link that stopped working?
 
-[![Suggest a resource](https://img.shields.io/badge💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
+[![Suggest a resource](https://img.shields.io/badge/💡_Suggest_a_resource-2BB3A8?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=suggest-a-resource.yml)
 [![Report a broken link](https://img.shields.io/badge/🔗_Report_a_broken_link-1E2A38?style=for-the-badge)](https://github.com/BoineeloMoyo/instagram_projects/issues/new?template=broken-link.yml)
 
 ---
