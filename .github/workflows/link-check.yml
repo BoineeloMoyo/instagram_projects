@@ -41,3 +41,10 @@ jobs:
           title: "🔗 Weekly link check found broken links"
           content-filepath: ./lychee/report.md
           labels: broken link
+
+      # Fail last, after the issue is filed, so the README badge reflects link health.
+      - name: Fail if any link is broken
+        if: steps.lychee.outputs.exit_code != 0
+        run: |
+          echo "::error::Broken links found. See the lychee report in the step above."
+          exit 1
