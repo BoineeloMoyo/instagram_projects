@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}</style>
+  <rect width="1200" height="520" rx="24" fill="#2BB3A8"/>
+  <circle cx="90" cy="80" r="32" fill="#FFE08A"/>
+  <text x="90" y="88" text-anchor="middle" font-size="20" font-weight="800" fill="#1E2A38">GO</text>
+  <g fill="#49C4BA"><rect x="0" y="380" width="40" height="140"/><rect x="1160" y="360" width="40" height="160"/></g>
+  <rect y="470" width="1200" height="50" fill="#249A90"/>
+  <text x="1160" y="72" text-anchor="end" font-size="42" font-weight="800" fill="#fff">PICK YOUR PATH</text>
+  <text x="1160" y="106" text-anchor="end" font-size="18" font-weight="600" letter-spacing="3" fill="#fff">THREE COURSES, ONE GOAL, ZERO TUITION</text>
+<rect x="50" y="150" width="1100" height="64" rx="20" fill="#fff"/>
+  <rect x="50" y="150" width="230" height="64" rx="20" fill="#3CCB7F"/>
+  <rect x="260" y="150" width="20" height="64" fill="#3CCB7F"/>
+  <text x="72" y="189" font-size="18" font-weight="800" fill="#fff" text-anchor="start">ML beginner (Python)</text>
+  <rect x="320" y="164" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#3CCB7F" stroke-width="2.5"/>
+  <text x="425" y="188" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">01 Stanford ML</text>
+  <path d="M540 182 L582 182" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M574 175 L584 182 L574 189" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="164" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#3CCB7F" stroke-width="2.5"/>
+  <text x="705" y="188" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">02 Harvard CS109x</text>
+  <path d="M820 182 L862 182" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M854 175 L864 182 L854 189" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="880" y="164" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#3CCB7F" stroke-width="2.5"/>
+  <text x="985" y="188" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">03 MIT math</text>
+  <rect x="50" y="228" width="1100" height="64" rx="20" fill="#fff"/>
+  <rect x="50" y="228" width="230" height="64" rx="20" fill="#5B6CF0"/>
+  <rect x="260" y="228" width="20" height="64" fill="#5B6CF0"/>
+  <text x="72" y="267" font-size="18" font-weight="800" fill="#fff" text-anchor="start">R user / statistics</text>
+  <rect x="320" y="242" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#5B6CF0" stroke-width="2.5"/>
+  <text x="425" y="266" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">05 Johns Hopkins</text>
+  <path d="M540 260 L582 260" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M574 253 L584 260 L574 267" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="242" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#5B6CF0" stroke-width="2.5"/>
+  <text x="705" y="266" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">03 MIT probability</text>
+  <path d="M820 260 L862 260" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M854 253 L864 260 L854 267" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="880" y="242" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#5B6CF0" stroke-width="2.5"/>
+  <text x="985" y="266" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">01 Stanford ML</text>
+  <rect x="50" y="306" width="1100" height="64" rx="20" fill="#fff"/>
+  <rect x="50" y="306" width="230" height="64" rx="20" fill="#F08A5D"/>
+  <rect x="260" y="306" width="20" height="64" fill="#F08A5D"/>
+  <text x="72" y="345" font-size="18" font-weight="800" fill="#fff" text-anchor="start">Deep learning</text>
+  <rect x="320" y="320" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#F08A5D" stroke-width="2.5"/>
+  <text x="425" y="344" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">01 Stanford ML</text>
+  <path d="M540 338 L582 338" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M574 331 L584 338 L574 345" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="320" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#F08A5D" stroke-width="2.5"/>
+  <text x="705" y="344" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">03 MIT linear algebra</text>
+  <path d="M820 338 L862 338" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M854 331 L864 338 L854 345" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="880" y="320" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#F08A5D" stroke-width="2.5"/>
+  <text x="985" y="344" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">04 TUM I2DL</text>
+  <rect x="50" y="384" width="1100" height="64" rx="20" fill="#fff"/>
+  <rect x="50" y="384" width="230" height="64" rx="20" fill="#9E2A3A"/>
+  <rect x="260" y="384" width="20" height="64" fill="#9E2A3A"/>
+  <text x="72" y="423" font-size="18" font-weight="800" fill="#fff" text-anchor="start">Data scientist</text>
+  <rect x="320" y="398" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#9E2A3A" stroke-width="2.5"/>
+  <text x="425" y="422" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">02 Harvard CS109x</text>
+  <path d="M540 416 L582 416" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M574 409 L584 416 L574 423" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="398" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#9E2A3A" stroke-width="2.5"/>
+  <text x="705" y="422" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">03 MIT statistics</text>
+  <path d="M820 416 L862 416" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M854 409 L864 416 L854 423" fill="none" stroke="#1E2A38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="880" y="398" width="210" height="36" rx="18" fill="#F1F4F8" stroke="#9E2A3A" stroke-width="2.5"/>
+  <text x="985" y="422" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="middle">01 Stanford ML</text>
+  <text x="40" y="503" font-size="16" font-weight="600" fill="#fff" opacity="0.85">@codewithboi</text>
+  <text x="1160" y="503" text-anchor="end" font-size="14" font-weight="600" fill="#fff" opacity="0.85">FREE UNIVERSITY DS + ML COURSES</text>
+</svg>
