@@ -1,6 +1,6 @@
 # Top 5 Free University Courses for Data Science and Machine Learning
 
-![Top 5 free university courses](../assets/hero.svg)
+![Top 5 free university courses](../assets/hero_ml.svg)
 
 > Stanford, Harvard, MIT, TU Munich and Johns Hopkins teach data science and machine learning online.
 > You can learn from all five without paying tuition, in Python **and** R.
