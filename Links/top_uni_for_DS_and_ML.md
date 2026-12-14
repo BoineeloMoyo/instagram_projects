@@ -35,7 +35,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## 01. Stanford: Machine Learning Specialization
 
-![Stanford Machine Learning Specialization](assets/01-stanford-ml.svg)
+![Stanford Machine Learning Specialization](../assets/01-stanford-ml.svg)
 
 **Course:** Machine Learning Specialization (3 courses)
 **School:** Stanford Online + DeepLearning.AI (Andrew Ng)
@@ -54,7 +54,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## 02. Harvard: Introduction to Data Science with Python
 
-![Harvard CS109x](assets/02-harvard-cs109x.svg)
+![Harvard CS109x](../assets/02-harvard-cs109x.svg)
 
 **Course:** Introduction to Data Science with Python (CS109x)
 **School:** Harvard University (HarvardX, Pavlos Protopapas)
@@ -73,7 +73,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## 03. MIT: Linear Algebra + Probability and Statistics
 
-![MIT Linear Algebra and Probability](assets/03-mit-math.svg)
+![MIT Linear Algebra and Probability](../assets/03-mit-math.svg)
 
 **Course:** Linear Algebra (18.06SC) + Introduction to Probability and Statistics (18.05)
 **School:** MIT (Gilbert Strang's linear algebra, plus MIT's intro statistics course)
@@ -92,7 +92,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## 04. TUM: Introduction to Deep Learning (I2DL)
 
-![TUM I2DL](assets/04-tum-i2dl.svg)
+![TUM I2DL](../assets/04-tum-i2dl.svg)
 
 **Course:** Introduction to Deep Learning (I2DL, IN2346)
 **School:** Technical University of Munich (Prof. Matthias Niessner)
@@ -113,7 +113,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## 05. Johns Hopkins: Data Science Specialization / R Programming
 
-![Johns Hopkins Data Science Specialization](assets/05-jhu-ds.svg)
+![Johns Hopkins Data Science Specialization](../assets/05-jhu-ds.svg)
 
 **Course:** Data Science Specialization (10 courses), including the standalone R Programming course
 **School:** Johns Hopkins University (Roger Peng, Brian Caffo, Jeff Leek)
@@ -132,7 +132,7 @@ You don't need the certificate to learn solid fundamentals. A GitHub project bui
 
 ## How to choose: pick by your goal
 
-![Learning paths](assets/learning-paths.svg)
+![Learning paths](../assets/learning-paths.svg)
 
 | If you are... | Take, in this order | Why |
 |---------------|---------------------|-----|
