@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}</style>
+  <rect width="1200" height="520" rx="24" fill="#B8434F"/>
+  <circle cx="90" cy="80" r="32" fill="#FFE08A"/>
+  <text x="90" y="88" text-anchor="middle" font-size="20" font-weight="800" fill="#1E2A38">01</text>
+  <g fill="#C9636D"><rect x="0" y="380" width="40" height="140"/><rect x="1160" y="360" width="40" height="160"/></g>
+  <rect y="470" width="1200" height="50" fill="#A03842"/>
+  <text x="1160" y="72" text-anchor="end" font-size="42" font-weight="800" fill="#fff">MACHINE LEARNING SPECIALIZATION</text>
+  <text x="1160" y="106" text-anchor="end" font-size="18" font-weight="600" letter-spacing="3" fill="#fff">ANDREW NG · STANFORD ONLINE + DEEPLEARNING.AI</text>
+<rect x="50" y="140" width="400" height="315" rx="20" fill="#fff"/>
+  <rect x="50" y="140" width="400" height="92" rx="20" fill="#B8434F"/>
+  <rect x="50" y="212" width="400" height="20" fill="#B8434F"/>
+  <rect x="72" y="158" width="56" height="56" rx="14" fill="#fff" opacity="0.95"/>
+  <text x="100" y="193" font-size="22" font-weight="800" fill="#B8434F" text-anchor="middle">01</text>
+  <text x="144" y="182" font-size="20" font-weight="800" fill="#fff" text-anchor="start">STANFORD</text>
+  <text x="144" y="204" font-size="14" font-weight="600" fill="#fff" text-anchor="start">ML Specialization</text>
+  <rect x="72" y="250" width="81" height="28" rx="14" fill="#3CCB7F"/><text x="112.4" y="269" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Beginner</text>
+  <rect x="160.8" y="250" width="88" height="28" rx="14" fill="#5B6CF0"/><text x="205.0" y="269" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">~2 months</text>
+  <rect x="257.2" y="250" width="66" height="28" rx="14" fill="#1E2A38"/><text x="290.0" y="269" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Python</text>
+  <text x="72" y="312" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Platform</text>
+  <text x="72" y="332" font-size="15" font-weight="700" fill="#1E2A38" text-anchor="start">Coursera / DeepLearning.AI</text>
+  <text x="72" y="366" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Access</text>
+  <text x="72" y="386" font-size="15" font-weight="700" fill="#1E2A38" text-anchor="start">Free to learn · cert paid or aid</text>
+  <text x="72" y="420" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Stack</text>
+  <text x="72" y="440" font-size="14" font-weight="700" fill="#B8434F" text-anchor="start">NumPy · scikit-learn · TensorFlow</text>
+  <path d="M456 297 L490 297" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M480 287 L494 297 L480 307" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="502" y="140" width="360" height="315" rx="20" fill="#fff"/>
+  <text x="524" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">What you'll cover</text>
+  <line x1="540" y1="200" x2="540" y2="430" stroke="#E3E8EE" stroke-width="4"/>
+  <circle cx="540" cy="205" r="11" fill="#B8434F"/>
+  <text x="540" y="210" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+  <text x="562" y="210" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Regression + classification</text>
+  <circle cx="540" cy="250" r="11" fill="#B8434F"/>
+  <text x="540" y="255" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+  <text x="562" y="255" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Gradient descent</text>
+  <circle cx="540" cy="295" r="11" fill="#B8434F"/>
+  <text x="540" y="300" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+  <text x="562" y="300" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Neural networks</text>
+  <circle cx="540" cy="340" r="11" fill="#B8434F"/>
+  <text x="540" y="345" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+  <text x="562" y="345" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Decision trees + XGBoost</text>
+  <circle cx="540" cy="385" r="11" fill="#B8434F"/>
+  <text x="540" y="390" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+  <text x="562" y="390" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Clustering + recommenders</text>
+  <circle cx="540" cy="430" r="11" fill="#B8434F"/>
+  <text x="540" y="435" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+  <text x="562" y="435" font-size="15" font-weight="600" fill="#1E2A38" text-anchor="start">Reinforcement learning</text>
+  <path d="M868 297 L900 297" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M890 287 L904 297 L890 307" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="912" y="140" width="238" height="315" rx="20" fill="#fff" stroke="#1E2A38" stroke-width="4"/>
+  <text x="932" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">Then build this</text>
+  <rect x="932" y="190" width="198" height="120" rx="12" fill="#1E2A38"/>
+  <circle cx="948" cy="206" r="4.5" fill="#F0544F"/>
+  <circle cx="962" cy="206" r="4.5" fill="#FFB547"/>
+  <circle cx="976" cy="206" r="4.5" fill="#3CCB7F"/>
+  <text x="946" y="238" font-size="13" font-weight="400" fill="#7FE0C4" text-anchor="start" class="m">$ git init</text>
+  <text x="946" y="262" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="start" class="m">$ python train.py</text>
+  <text x="946" y="286" font-size="13" font-weight="400" fill="#FFE08A" text-anchor="start" class="m">  val_acc: 0.94</text>
+  <text x="932" y="346" font-size="17" font-weight="800" fill="#B8434F" text-anchor="start">Recommender system</text>
+  <text x="932" y="372" font-size="13.5" font-weight="400" fill="#6B7785" text-anchor="start">from course 3, on your</text>
+  <text x="932" y="392" font-size="13.5" font-weight="400" fill="#6B7785" text-anchor="start">own data</text>
+  <text x="932" y="438" font-size="13.5" font-weight="700" fill="#1E2A38" text-anchor="start">Push it to GitHub.</text>
+  <text x="40" y="503" font-size="16" font-weight="600" fill="#fff" opacity="0.85">@codewithboi</text>
+  <text x="1160" y="503" text-anchor="end" font-size="14" font-weight="600" fill="#fff" opacity="0.85">FREE UNIVERSITY DS + ML COURSES</text>
+</svg>
