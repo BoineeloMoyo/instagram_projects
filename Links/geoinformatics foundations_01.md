@@ -38,7 +38,7 @@ Use the DuckDB CLI, a notebook, or DBeaver. The SQL is the same everywhere.
 
 ## 01. Columnar + Arrow thinking
 
-![Row store vs columnar store](assets/01-columnar-arrow.svg)
+![Row store vs columnar store](/assets/01-columnar-arrow.svg)
 
 **Why it matters:** Analytics rarely needs every field. A row format like CSV or GeoJSON makes you read everything. A columnar format reads two columns out of forty and skips whole chunks that can't match your filter. That is where the 10x to 100x speedups in modern geo tooling come from.
 

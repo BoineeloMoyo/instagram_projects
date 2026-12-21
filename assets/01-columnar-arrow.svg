@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}</style>
+  <rect width="1200" height="520" rx="24" fill="#5B6CF0"/>
+  <circle cx="90" cy="80" r="32" fill="#FFE08A"/>
+  <text x="90" y="88" text-anchor="middle" font-size="22" font-weight="800" fill="#1E2A38">01</text>
+  <g fill="#7384F5"><rect x="0" y="380" width="40" height="140"/><rect x="1160" y="360" width="40" height="160"/></g>
+  <rect y="470" width="1200" height="50" fill="#4C5BD6"/>
+  <text x="1160" y="72" text-anchor="end" font-size="44" font-weight="800" fill="#fff">COLUMNAR + ARROW</text>
+  <text x="1160" y="106" text-anchor="end" font-size="18" font-weight="600" letter-spacing="3" fill="#fff">READ LESS, COMPUTE FASTER</text>
+<rect x="50" y="140" width="400" height="315" rx="20" fill="#fff"/>
+  <text x="72" y="172" font-size="16" font-weight="700" fill="#1E2A38" text-anchor="start">Row store · CSV, GeoJSON</text>
+  <text x="72" y="192" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Reads every field of every row</text>
+  <rect x="72" y="210" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="210" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="210" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="210" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="210" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="72" y="246" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="246" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="246" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="246" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="246" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="72" y="282" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="282" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="282" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="282" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="282" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="72" y="318" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="318" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="318" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="318" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="318" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="72" y="354" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="354" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="354" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="354" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="354" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="72" y="390" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="144" y="390" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="216" y="390" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="288" y="390" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <rect x="360" y="390" width="68" height="30" rx="5" fill="#F7C6B5"/>
+  <text x="106" y="232" font-size="11" font-weight="700" fill="#9E3B22" text-anchor="middle">id</text>
+  <text x="178" y="232" font-size="11" font-weight="700" fill="#9E3B22" text-anchor="middle">name</text>
+  <text x="250" y="232" font-size="11" font-weight="700" fill="#9E3B22" text-anchor="middle">class</text>
+  <text x="322" y="232" font-size="11" font-weight="700" fill="#9E3B22" text-anchor="middle">height</text>
+  <text x="394" y="232" font-size="11" font-weight="700" fill="#9E3B22" text-anchor="middle">geometry</text>
+  <text x="72" y="444" font-size="14" font-weight="800" fill="#E8604C" text-anchor="start">Scans 100% of the file</text>
+  <path d="M458 297 L492 297" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M482 287 L496 297 L482 307" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="502" y="140" width="400" height="315" rx="20" fill="#fff"/>
+  <text x="524" y="172" font-size="16" font-weight="700" fill="#1E2A38" text-anchor="start">Columnar · Arrow + Parquet</text>
+  <text x="524" y="192" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Reads only the columns you ask for</text>
+  <rect x="524" y="210" width="68" height="210" rx="8" fill="#E6E9F2"/>
+  <text x="558" y="232" font-size="11" font-weight="700" fill="#6B7785" text-anchor="middle">id</text>
+  <rect x="532" y="250" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="532" y="286" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="532" y="322" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="532" y="358" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="532" y="394" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="596" y="210" width="68" height="210" rx="8" fill="#E6E9F2"/>
+  <text x="630" y="232" font-size="11" font-weight="700" fill="#6B7785" text-anchor="middle">name</text>
+  <rect x="604" y="250" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="604" y="286" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="604" y="322" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="604" y="358" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="604" y="394" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="668" y="210" width="68" height="210" rx="8" fill="#E6E9F2"/>
+  <text x="702" y="232" font-size="11" font-weight="700" fill="#6B7785" text-anchor="middle">class</text>
+  <rect x="676" y="250" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="676" y="286" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="676" y="322" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="676" y="358" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="676" y="394" width="52" height="6" rx="3" fill="#D3D8E3"/>
+  <rect x="740" y="210" width="68" height="210" rx="8" fill="#5B6CF0"/>
+  <text x="774" y="232" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">height</text>
+  <rect x="748" y="250" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="748" y="286" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="748" y="322" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="748" y="358" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="748" y="394" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="812" y="210" width="68" height="210" rx="8" fill="#5B6CF0"/>
+  <text x="846" y="232" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">geometry</text>
+  <rect x="820" y="250" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="820" y="286" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="820" y="322" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="820" y="358" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <rect x="820" y="394" width="52" height="6" rx="3" fill="#C9D0FF"/>
+  <text x="524" y="444" font-size="14" font-weight="800" fill="#3F4FD9" text-anchor="start">Scans 2 of 5 columns</text>
+  <rect x="926" y="140" width="224" height="315" rx="20" fill="#fff" stroke="#1E2A38" stroke-width="4"/>
+  <text x="946" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">Parquet extras</text>
+  <circle cx="954" cy="201" r="6" fill="#5B6CF0"/>
+  <text x="968" y="206" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="start">Row groups</text>
+  <text x="968" y="226" font-size="12.5" font-weight="400" fill="#6B7785" text-anchor="start">bbox stats per chunk</text>
+  <circle cx="954" cy="261" r="6" fill="#5B6CF0"/>
+  <text x="968" y="266" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="start">Predicate pushdown</text>
+  <text x="968" y="286" font-size="12.5" font-weight="400" fill="#6B7785" text-anchor="start">skip chunks outside AOI</text>
+  <circle cx="954" cy="321" r="6" fill="#5B6CF0"/>
+  <text x="968" y="326" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="start">Compression</text>
+  <text x="968" y="346" font-size="12.5" font-weight="400" fill="#6B7785" text-anchor="start">5 to 10x smaller</text>
+  <circle cx="954" cy="381" r="6" fill="#5B6CF0"/>
+  <text x="968" y="386" font-size="14" font-weight="700" fill="#1E2A38" text-anchor="start">Zero-copy Arrow</text>
+  <text x="968" y="406" font-size="12.5" font-weight="400" fill="#6B7785" text-anchor="start">share data, no conversion</text>
+  <text x="40" y="503" font-size="16" font-weight="600" fill="#fff" opacity="0.85">@codewithboi</text>
+  <text x="1160" y="503" text-anchor="end" font-size="14" font-weight="600" fill="#fff" opacity="0.85">MODERN GEOINFORMATICS · PART 1</text>
+</svg>
