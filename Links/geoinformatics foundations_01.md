@@ -300,15 +300,6 @@ def test_lonlat_to_utm32n_is_not_flipped():
 4. **Using `ST_Contains` when you meant `ST_Covers`.** Points on boundaries silently disappear.
 5. **Trusting that a coordinate pair is lon/lat.** Check the CRS, check the axis order, and write the test.
 
----
-
-## Coming next in the series
-
-- **Part 2:** Raster and arrays: COG, Zarr, Xarray, chunking
-- **Part 3:** Finding and streaming Earth observation data with STAC
-- **Part 4:** Spatial indexing at scale: H3, S2, Hilbert curves, partitioning
-- **Part 5:** Geospatial data pipelines: orchestration, validation, testing
-- **Part 6:** GeoAI: foundation models, segmentation, embeddings
 
 Follow [@codewithboi](https://instagram.com/codewithboi) for each part. Building the checkpoint project? Tag me. I want to see your city.
 
