@@ -117,7 +117,7 @@ curl -s -r -4 https://<public-bucket-url>/some-file.parquet
 
 ## 03. Spatial SQL basics
 
-![Spatial join, result map and predicate cheat sheet](assets/03-spatial-sql.svg)
+![Spatial join, result map and predicate cheat sheet](/assets/03-spatial-sql.svg)
 
 **Why it matters:** Most real GIS questions, like "how many X are in each Y" or "what is within 500 m of Z", are joins with a geometric condition. Once you can express them in SQL, the same skill works in DuckDB, PostGIS, BigQuery, Snowflake, Databricks and Sedona.
 
@@ -158,7 +158,7 @@ SELECT
 
 ## 04. CRS handling + axis order
 
-![Axis order mistake and CRS rules](assets/04-crs-axis-order.svg)
+![Axis order mistake and CRS rules](/assets/04-crs-axis-order.svg)
 
 **Why it matters:** A coordinate is two numbers plus an agreement about what they mean. Get the agreement wrong and your point in Braunschweig lands in the Arabian Sea, or your area comes back in square degrees. These bugs don't throw errors. They ship to production.
 
