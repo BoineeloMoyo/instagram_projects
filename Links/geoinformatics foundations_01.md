@@ -290,15 +290,6 @@ def test_lonlat_to_utm32n_is_not_flipped():
     assert round(northing, -2) == 5792000   # 5792044.7
 ```
 
----
-
-## Five mistakes these foundations prevent
-
-1. **Downloading a 50 GB file to read 2 MB of it.** Query in place.
-2. **Saving analytics results as GeoJSON or Shapefile.** Use GeoParquet: smaller, typed, and it keeps the CRS.
-3. **Computing areas in EPSG:4326 or EPSG:3857.** Transform to a projected or equal-area CRS first.
-4. **Using `ST_Contains` when you meant `ST_Covers`.** Points on boundaries silently disappear.
-5. **Trusting that a coordinate pair is lon/lat.** Check the CRS, check the axis order, and write the test.
 
 
 Follow [@codewithboi](https://instagram.com/codewithboi) for each part. Building the checkpoint project? Tag me. I want to see your city.
