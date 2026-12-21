@@ -78,7 +78,7 @@ WHERE path_in_schema LIKE 'bbox%';
 
 ## 02. Cloud-native principles
 
-![HTTP range requests against a Parquet file on S3](assets/02-cloud-native.svg)
+![HTTP range requests against a Parquet file on S3](/assets/02-cloud-native.svg)
 
 **Why it matters:** Modern geodata is too big to download: national building footprints, global imagery, Overture Maps. Cloud-native formats are designed so a client can fetch only the bytes it needs over plain HTTP. You run the query and the data stays in the bucket.
 
