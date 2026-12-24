@@ -4,9 +4,6 @@
 
 Part 1 gave you the mental model: columnar data, cloud-native access, spatial SQL and CRS discipline. Part 2 gives you the vocabulary. Every serious geospatial stack today is built from a small set of open formats and APIs. Know what each one is for and you can read any architecture diagram, pick the right tool in minutes, and stop converting everything to Shapefile.
 
-The sections follow the path data travels: **store it, store it big, store it in 3D, serve it, ship it to a map, index the planet.**
-
-One idea connects almost every format here: **an index or directory sits at a known place in the file, so a client fetches only the bytes it needs with HTTP range requests.** Once you see that pattern, every new format is easy to learn.
 
 | # | Section | What to learn | One-line rule |
 |---|---|---|---|
@@ -17,7 +14,6 @@ One idea connects almost every format here: **an index or directory sits at a kn
 | 05 | Tiles | MVT & MLT, PMTiles | MVT or MLT is what's inside, PMTiles is the box |
 | 06 | Spatial Indexes | H3 & S2, A5 & OGC API DGGS | Turn geometry into cell IDs, then join like normal data |
 
----
 
 ## 01. Vector Storage
 
@@ -51,11 +47,10 @@ WHERE bbox.xmin > 10.45 AND bbox.xmax < 10.60 AND bbox.ymin > 52.22 AND bbox.yma
 - GeoParquet spec and tools: https://geoparquet.org/
 - GeoPackage standard: https://www.geopackage.org/
 
----
 
 ## 02. Raster & Multidimensional
 
-![Raster and multidimensional](assets/02-raster-multidimensional.svg)
+![Raster and multidimensional](/assets/02-raster-multidimensional.svg)
 
 **Why it matters.** Satellite imagery, elevation models and climate models are rasters or N-dimensional arrays, and they are huge: one Sentinel-2 scene is about a gigabyte, and climate archives reach petabytes. Cloud Optimized GeoTIFF (COG) and Zarr let you read only the tile or chunk you need, straight from object storage. Every Earth observation and climate AI workflow depends on that.
 
@@ -86,11 +81,11 @@ ds.to_zarr("temperature.zarr", zarr_format=3, mode="w")   # xarray + zarr-python
 - COG overview: https://cogeo.org/
 - Cloud-Native Geospatial Formats Guide (COG and Zarr): https://guide.cloudnativegeo.org/
 
----
+
 
 ## 03. Point Clouds
 
-![Point clouds](assets/03-point-clouds.svg)
+![Point clouds](/assets/03-point-clouds.svg)
 
 **Why it matters.** Lidar and photogrammetry capture the world as billions of 3D points with attributes such as intensity, return number and classification. They power flood models, forest inventories, powerline inspection and digital twins. LAS/LAZ is the format every lidar program delivers. COPC makes the same data streamable: it is to point clouds what COG is to rasters.
 
@@ -115,11 +110,10 @@ pdal translate survey.laz survey.copc.laz
 - COPC specification: https://copc.io/
 - USGS 3DEP lidar as COPC (free data): https://planetarycomputer.microsoft.com/dataset/3dep-lidar-copc
 
----
 
 ## 04. OGC APIs
 
-![OGC APIs](assets/04-ogc-apis.svg)
+![OGC APIs](/assets/04-ogc-apis.svg)
 
 **Why it matters.** Files are great for bulk access. When data changes often, is huge, or needs filtering and computing on the server, you need an API. The OGC API family replaces the XML-heavy WMS, WFS and WPS with plain REST, JSON and OpenAPI: URLs you can open in a browser and responses any language can read. Clients like QGIS and GDAL work with them out of the box, so you don't have to design your own API.
 
@@ -144,11 +138,10 @@ curl "https://demo.pygeoapi.io/master/collections/lakes/items?f=json&limit=2"
 - OGC API overview and status of each standard: https://ogcapi.ogc.org/
 - pygeoapi, a Python server to try them all: https://pygeoapi.io/
 
----
 
 ## 05. Tiles
 
-![Tiles](assets/05-tiles.svg)
+![Tiles](/assets/05-tiles.svg)
 
 **Why it matters.** Web maps are fast because they never draw the whole world. The map is cut into a `z/x/y` pyramid: zoom 0 is one tile, and every zoom level splits each tile into four. Two questions decide your tile stack: how the data inside a tile is encoded (MVT or MLT), and how the tiles are packaged and served (PMTiles). Keep those two apart and the topic gets simple.
 
@@ -173,11 +166,10 @@ pmtiles show buildings.pmtiles
 - PMTiles docs and viewer: https://docs.protomaps.com/
 - MapLibre Tile specification: https://maplibre.org/maplibre-tile-spec/
 
----
 
 ## 06. Spatial Indexes
 
-![Spatial indexes](assets/06-spatial-indexes.svg)
+![Spatial indexes](/assets/06-spatial-indexes.svg)
 
 **Why it matters.** Spatial joins on raw geometry are expensive. A discrete global grid system (DGGS) splits the planet into cells with IDs at many resolutions. Convert points and polygons to cell IDs once, and spatial questions become ordinary `GROUP BY` and `JOIN` operations. That is how ride-hailing, delivery and telecom companies analyze billions of events, and it makes location data easy to use as features in ML models.
 
@@ -257,6 +249,5 @@ city-formats-lab/
 
 ---
 
-Part 3 is next: catalogs with STAC and real processing pipelines.
 
 **Follow [@codewithboi](https://www.instagram.com/codewithboi/) for the rest of the series.**
