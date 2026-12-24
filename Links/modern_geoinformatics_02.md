@@ -113,7 +113,7 @@ pdal translate survey.laz survey.copc.laz
 
 ## 04. OGC APIs
 
-![OGC APIs](/assets/04-ogc-apis.svg)
+![OGC APIs](/assets/05-ogc-apis.svg)
 
 **Why it matters.** Files are great for bulk access. When data changes often, is huge, or needs filtering and computing on the server, you need an API. The OGC API family replaces the XML-heavy WMS, WFS and WPS with plain REST, JSON and OpenAPI: URLs you can open in a browser and responses any language can read. Clients like QGIS and GDAL work with them out of the box, so you don't have to design your own API.
 
@@ -141,7 +141,7 @@ curl "https://demo.pygeoapi.io/master/collections/lakes/items?f=json&limit=2"
 
 ## 05. Tiles
 
-![Tiles](/assets/05-tiles.svg)
+![Tiles](/assets/04-tiles.svg)
 
 **Why it matters.** Web maps are fast because they never draw the whole world. The map is cut into a `z/x/y` pyramid: zoom 0 is one tile, and every zoom level splits each tile into four. Two questions decide your tile stack: how the data inside a tile is encoded (MVT or MLT), and how the tiles are packaged and served (PMTiles). Keep those two apart and the topic gets simple.
 
