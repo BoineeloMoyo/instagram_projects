@@ -50,7 +50,7 @@ WHERE bbox.xmin > 10.45 AND bbox.xmax < 10.60 AND bbox.ymin > 52.22 AND bbox.yma
 
 ## 02. Raster & Multidimensional
 
-![Raster and multidimensional](assets/02-raster-multidimensional.svg)
+![Raster and multidimensional](/assets/02-raster-multidimensional.svg)
 
 **Why it matters.** Satellite imagery, elevation models and climate models are rasters or N-dimensional arrays, and they are huge: one Sentinel-2 scene is about a gigabyte, and climate archives reach petabytes. Cloud Optimized GeoTIFF (COG) and Zarr let you read only the tile or chunk you need, straight from object storage. Every Earth observation and climate AI workflow depends on that.
 
@@ -85,7 +85,7 @@ ds.to_zarr("temperature.zarr", zarr_format=3, mode="w")   # xarray + zarr-python
 
 ## 03. Point Clouds
 
-![Point clouds](assets/03-point-clouds.svg)
+![Point clouds](/assets/03-point-clouds.svg)
 
 **Why it matters.** Lidar and photogrammetry capture the world as billions of 3D points with attributes such as intensity, return number and classification. They power flood models, forest inventories, powerline inspection and digital twins. LAS/LAZ is the format every lidar program delivers. COPC makes the same data streamable: it is to point clouds what COG is to rasters.
 
@@ -110,7 +110,6 @@ pdal translate survey.laz survey.copc.laz
 - COPC specification: https://copc.io/
 - USGS 3DEP lidar as COPC (free data): https://planetarycomputer.microsoft.com/dataset/3dep-lidar-copc
 
----
 
 ## 04. OGC APIs
 
