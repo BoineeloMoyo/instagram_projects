@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}</style>
+  <rect width="1200" height="520" rx="24" fill="#E8604C"/>
+  <circle cx="90" cy="80" r="32" fill="#FFE08A"/>
+  <text x="90" y="88" text-anchor="middle" font-size="22" font-weight="800" fill="#1E2A38">04</text>
+  <g fill="#EE7E6D"><rect x="0" y="380" width="40" height="140"/><rect x="1160" y="360" width="40" height="160"/></g>
+  <rect y="470" width="1200" height="50" fill="#CF4F3C"/>
+  <text x="1160" y="72" text-anchor="end" font-size="44" font-weight="800" fill="#fff">TILES</text>
+  <text x="1160" y="106" text-anchor="end" font-size="18" font-weight="600" letter-spacing="3" fill="#fff">HOW MAPS GET TO YOUR SCREEN FAST</text>
+<rect x="50" y="140" width="360" height="315" rx="20" fill="#fff"/>
+  <text x="72" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">Tile pyramid (z / x / y)</text>
+  <rect x="72" y="324" width="57" height="57" rx="3" fill="#F7C6B5"/>
+  <text x="102.0" y="408" font-size="13" font-weight="800" fill="#6B7785" text-anchor="middle">z0</text>
+  <rect x="146" y="294" width="42" height="42" rx="3" fill="#F3A68C"/>
+  <rect x="146" y="339" width="42" height="42" rx="3" fill="#F3A68C"/>
+  <rect x="191" y="294" width="42" height="42" rx="3" fill="#F3A68C"/>
+  <rect x="191" y="339" width="42" height="42" rx="3" fill="#F3A68C"/>
+  <text x="191.0" y="408" font-size="13" font-weight="800" fill="#6B7785" text-anchor="middle">z1</text>
+  <rect x="252" y="260" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="252" y="291" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="252" y="322" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="252" y="353" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="283" y="260" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="283" y="291" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="283" y="322" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="283" y="353" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="314" y="260" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="314" y="291" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="314" y="322" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="314" y="353" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="345" y="260" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="345" y="291" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="345" y="322" width="28" height="28" rx="3" fill="#E8604C"/>
+  <rect x="345" y="353" width="28" height="28" rx="3" fill="#E8604C"/>
+  <text x="314.0" y="408" font-size="13" font-weight="800" fill="#6B7785" text-anchor="middle">z2</text>
+  <text x="72" y="214" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Same map, cut into squares.</text>
+  <text x="72" y="234" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Each zoom doubles the detail.</text>
+  <text x="72" y="440" font-size="13" font-weight="700" fill="#C4472F" text-anchor="start">4^z tiles per zoom level</text>
+  <path d="M416 297 L446 297" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M436 287 L450 297 L436 307" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="458" y="140" width="330" height="315" rx="20" fill="#fff"/>
+  <text x="480" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">PMTiles: one file, no server</text>
+  <rect x="480" y="190" width="286" height="50" rx="8" fill="#FDE3DE"/>
+  <rect x="480" y="190" width="60" height="50" rx="6" fill="#FFB547"/>
+  <text x="510.0" y="220" font-size="12" font-weight="700" fill="#1E2A38" text-anchor="middle">header</text>
+  <rect x="540" y="190" width="44" height="50" rx="6" fill="#F08A5D"/>
+  <text x="562.0" y="220" font-size="12" font-weight="700" fill="#1E2A38" text-anchor="middle">dir</text>
+  <rect x="584" y="190" width="182" height="50" rx="6" fill="#F7C6B5"/>
+  <text x="675.0" y="220" font-size="12" font-weight="700" fill="#1E2A38" text-anchor="middle">tiles . . .</text>
+  <text x="480" y="272" font-size="13.5" font-weight="600" fill="#1E2A38" text-anchor="start">1. range-read header + directory</text>
+  <text x="480" y="296" font-size="13.5" font-weight="600" fill="#1E2A38" text-anchor="start">2. look up z/x/y offset</text>
+  <text x="480" y="320" font-size="13.5" font-weight="600" fill="#1E2A38" text-anchor="start">3. range-read that one tile</text>
+  <text x="480" y="360" font-size="13" font-weight="700" fill="#C4472F" text-anchor="start">Host on S3, R2 or GitHub Pages</text>
+  <text x="480" y="384" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Raster or vector tiles inside</text>
+  <text x="480" y="408" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Archive format, not a tile encoding</text>
+  <path d="M794 297 L824 297" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M814 287 L828 297 L814 307" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="836" y="140" width="314" height="315" rx="20" fill="#fff" stroke="#1E2A38" stroke-width="4"/>
+  <text x="856" y="172" font-size="16" font-weight="800" fill="#1E2A38" text-anchor="start">Inside a vector tile</text>
+  <text x="856" y="204" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">MVT (2014, Protobuf, row-based)</text>
+  <rect x="856" y="216" width="274" height="10" rx="3" fill="#F7C6B5"/>
+  <rect x="856" y="230" width="274" height="10" rx="3" fill="#C9D0FF"/>
+  <rect x="856" y="244" width="274" height="10" rx="3" fill="#BFE9D6"/>
+  <rect x="856" y="258" width="274" height="10" rx="3" fill="#F7C6B5"/>
+  <rect x="856" y="272" width="274" height="10" rx="3" fill="#C9D0FF"/>
+  <text x="856" y="312" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">MLT 1.0 (2026, columnar)</text>
+  <rect x="856" y="324" width="50" height="66" rx="4" fill="#F7C6B5"/>
+  <rect x="912" y="324" width="50" height="66" rx="4" fill="#C9D0FF"/>
+  <rect x="968" y="324" width="50" height="66" rx="4" fill="#BFE9D6"/>
+  <rect x="1024" y="324" width="50" height="66" rx="4" fill="#FFE08A"/>
+  <rect x="1080" y="324" width="50" height="66" rx="4" fill="#E3E8EE"/>
+  <text x="856" y="416" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Smaller tiles, faster decoding,</text>
+  <text x="856" y="436" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">GPU-friendly: think Parquet for maps</text>
+  <text x="40" y="503" font-size="16" font-weight="600" fill="#fff" opacity="0.85">@codewithboi</text>
+  <text x="1160" y="503" text-anchor="end" font-size="14" font-weight="600" fill="#fff" opacity="0.85">MODERN GEOINFORMATICS · PART 2</text>
+</svg>

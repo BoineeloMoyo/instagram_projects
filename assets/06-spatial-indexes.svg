@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <style>text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace}</style>
+  <rect width="1200" height="520" rx="24" fill="#2FA97C"/>
+  <circle cx="90" cy="80" r="32" fill="#FFE08A"/>
+  <text x="90" y="88" text-anchor="middle" font-size="22" font-weight="800" fill="#1E2A38">06</text>
+  <g fill="#52BC94"><rect x="0" y="380" width="40" height="140"/><rect x="1160" y="360" width="40" height="160"/></g>
+  <rect y="470" width="1200" height="50" fill="#26936B"/>
+  <text x="1160" y="72" text-anchor="end" font-size="44" font-weight="800" fill="#fff">SPATIAL INDEXES</text>
+  <text x="1160" y="106" text-anchor="end" font-size="18" font-weight="600" letter-spacing="3" fill="#fff">GRID THE PLANET, THEN JOIN ON CELL IDS</text>
+<rect x="50" y="140" width="258" height="315" rx="20" fill="#fff"/>
+  <text x="70" y="174" font-size="19" font-weight="800" fill="#1E2A38" text-anchor="start">H3</text>
+  <text x="70" y="196" font-size="13" font-weight="600" fill="#6B7785" text-anchor="start">Uber · hexagons</text>
+  <polygon points="133.5,261.9 123.2,279.6 102.8,279.6 92.5,261.9 102.7,244.1 123.2,244.1" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="133.5,300.0 123.2,317.8 102.8,317.8 92.5,300.0 102.7,282.2 123.2,282.2" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="133.5,338.1 123.2,355.9 102.8,355.9 92.5,338.1 102.7,320.4 123.2,320.4" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="166.5,242.8 156.2,260.6 135.8,260.6 125.5,242.8 135.8,225.1 156.2,225.1" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="166.5,280.9 156.2,298.7 135.8,298.7 125.5,280.9 135.8,263.2 156.2,263.2" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="166.5,319.1 156.2,336.8 135.8,336.8 125.5,319.1 135.8,301.3 156.2,301.3" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="166.5,357.2 156.2,374.9 135.8,374.9 125.5,357.2 135.8,339.4 156.2,339.4" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="199.5,261.9 189.2,279.6 168.8,279.6 158.5,261.9 168.8,244.1 189.2,244.1" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="199.5,300.0 189.2,317.8 168.8,317.8 158.5,300.0 168.8,282.2 189.2,282.2" fill="#3CCB7F" stroke="#fff" stroke-width="2"/>
+  <polygon points="199.5,338.1 189.2,355.9 168.8,355.9 158.5,338.1 168.8,320.4 189.2,320.4" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="232.5,242.8 222.2,260.6 201.8,260.6 191.5,242.8 201.8,225.1 222.2,225.1" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="232.5,280.9 222.2,298.7 201.8,298.7 191.5,280.9 201.8,263.2 222.2,263.2" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="232.5,319.1 222.2,336.8 201.8,336.8 191.5,319.1 201.8,301.3 222.2,301.3" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="232.5,357.2 222.2,374.9 201.8,374.9 191.5,357.2 201.8,339.4 222.2,339.4" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="265.5,261.9 255.2,279.6 234.8,279.6 224.5,261.9 234.8,244.1 255.2,244.1" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="265.5,300.0 255.2,317.8 234.8,317.8 224.5,300.0 234.8,282.2 255.2,282.2" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <polygon points="265.5,338.1 255.2,355.9 234.8,355.9 224.5,338.1 234.8,320.4 255.2,320.4" fill="#D6F3E3" stroke="#fff" stroke-width="2"/>
+  <text x="70" y="406" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">16 levels, 122 base cells</text>
+  <text x="70" y="428" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Neighbors are equidistant</text>
+  <rect x="328" y="140" width="258" height="315" rx="20" fill="#fff"/>
+  <text x="348" y="174" font-size="19" font-weight="800" fill="#1E2A38" text-anchor="start">S2</text>
+  <text x="348" y="196" font-size="13" font-weight="600" fill="#6B7785" text-anchor="start">Google · squares</text>
+  <rect x="385" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="385" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="403" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="421" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="439" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="457" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="475" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="493" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="232" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="250" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="268" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="286" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="304" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="322" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="340" width="16" height="16" fill="#E3E7FF"/>
+  <rect x="511" y="358" width="16" height="16" fill="#E3E7FF"/>
+  <path d="M393 240 L393 258 L411 258 L411 240 L429 240 L447 240 L447 258 L429 258 L429 276 L447 276 L447 294 L429 294 L411 294 L411 276 L393 276 L393 294 L393 312 L411 312 L411 330 L393 330 L393 348 L393 366 L411 366 L411 348 L429 348 L429 366 L447 366 L447 348 L447 330 L429 330 L429 312 L447 312 L465 312 L483 312 L483 330 L465 330 L465 348 L465 366 L483 366 L483 348 L501 348 L501 366 L519 366 L519 348 L519 330 L501 330 L501 312 L519 312 L519 294 L519 276 L501 276 L501 294 L483 294 L465 294 L465 276 L483 276 L483 258 L465 258 L465 240 L483 240 L501 240 L501 258 L519 258 L519 240" fill="none" stroke="#5B6CF0" stroke-width="2.5"/>
+  <text x="348" y="406" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">31 levels on 6 cube faces</text>
+  <text x="348" y="428" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Hilbert curve keeps neighbors close</text>
+  <rect x="606" y="140" width="258" height="315" rx="20" fill="#fff"/>
+  <text x="626" y="174" font-size="19" font-weight="800" fill="#1E2A38" text-anchor="start">A5</text>
+  <text x="626" y="196" font-size="13" font-weight="600" fill="#6B7785" text-anchor="start">equal-area pentagons</text>
+  <polygon points="651.0,222.0 675.7,240.0 666.3,269.0 635.7,269.0 626.3,240.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="705.0,274.0 680.3,256.0 689.7,227.0 720.3,227.0 729.7,256.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="759.0,222.0 783.7,240.0 774.3,269.0 743.7,269.0 734.3,240.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="813.0,274.0 788.3,256.0 797.7,227.0 828.3,227.0 837.7,256.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="678.0,324.0 653.3,306.0 662.7,277.0 693.3,277.0 702.7,306.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="732.0,272.0 756.7,290.0 747.3,319.0 716.7,319.0 707.3,290.0" fill="#F08A5D" stroke="#fff" stroke-width="2"/>
+  <polygon points="786.0,324.0 761.3,306.0 770.7,277.0 801.3,277.0 810.7,306.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="840.0,272.0 864.7,290.0 855.3,319.0 824.7,319.0 815.3,290.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="651.0,322.0 675.7,340.0 666.3,369.0 635.7,369.0 626.3,340.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="705.0,374.0 680.3,356.0 689.7,327.0 720.3,327.0 729.7,356.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="759.0,322.0 783.7,340.0 774.3,369.0 743.7,369.0 734.3,340.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <polygon points="813.0,374.0 788.3,356.0 797.7,327.0 828.3,327.0 837.7,356.0" fill="#FCE0D3" stroke="#fff" stroke-width="2"/>
+  <text x="626" y="406" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">31 levels, true equal area</text>
+  <text x="626" y="428" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Fair counts per cell, worldwide</text>
+  <rect x="884" y="140" width="258" height="315" rx="20" fill="#fff"/>
+  <text x="904" y="174" font-size="19" font-weight="800" fill="#1E2A38" text-anchor="start">OGC DGGS API</text>
+  <text x="904" y="196" font-size="13" font-weight="600" fill="#6B7785" text-anchor="start">the standard API</text>
+  <rect x="904" y="222" width="218" height="150" rx="12" fill="#1E2A38"/>
+  <text x="918" y="256" font-size="12.5" font-weight="400" fill="#7FE0C4" text-anchor="start" class="m" xml:space="preserve">GET /dggs</text>
+  <text x="918" y="284" font-size="12.5" font-weight="400" fill="#E6EAF0" text-anchor="start" class="m" xml:space="preserve">GET /dggs/{id}/zones</text>
+  <text x="918" y="312" font-size="12.5" font-weight="400" fill="#E6EAF0" text-anchor="start" class="m" xml:space="preserve">GET /zones/{zone}/data</text>
+  <text x="918" y="340" font-size="12.5" font-weight="400" fill="#FFE08A" text-anchor="start" class="m" xml:space="preserve">  zone-depth=3</text>
+  <text x="904" y="406" font-size="13" font-weight="700" fill="#1E2A38" text-anchor="start">OGC Standard (2025)</text>
+  <text x="904" y="428" font-size="13" font-weight="400" fill="#6B7785" text-anchor="start">Serve data by zone, any DGGRS</text>
+  <text x="40" y="503" font-size="16" font-weight="600" fill="#fff" opacity="0.85">@codewithboi</text>
+  <text x="1160" y="503" text-anchor="end" font-size="14" font-weight="600" fill="#fff" opacity="0.85">MODERN GEOINFORMATICS · PART 2</text>
+</svg>
