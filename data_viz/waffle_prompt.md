@@ -1,10 +1,10 @@
-# WAFFLE prompt (send to anyone who comments WAFFLE)
+# WAFFLE prompt
 
-I've attached superstore.csv (the Superstore sample dataset from Kaggle). Build me one self-contained HTML file with an interactive waffle chart.
+I've attached xxx data e.g country population data in excel or csv format.. Build me one self-contained HTML file with an interactive waffle chart.
 
 **Data**
 - Read the CSV. It may be Windows-1252 (latin-1) encoded, not UTF-8, so handle that.
-- Group total Sales by Segment.
+- Group total Sales by Segment. (this is important so edit to what you want to show)
 - Turn the shares into exactly 100 squares using the largest remainder method, so the squares always add up to 100 (normal rounding can give 99 or 101).
 - Before you write the file, print a small table (segment, sales, share %, squares) so I can check the numbers.
 
