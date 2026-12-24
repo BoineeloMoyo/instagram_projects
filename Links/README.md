@@ -21,7 +21,7 @@ One idea connects almost every format here: **an index or directory sits at a kn
 
 ## 01. Vector Storage
 
-![Vector storage](assets/01-vector-storage.svg)
+![Vector storage](/assets/01-vector-storage.svg)
 
 **Why it matters.** Points, lines and polygons with attributes are the most common geospatial data you will touch. Shapefile was the default for 30 years and it shows: 10-character column names, a 2 GB limit and several files per layer. GeoPackage replaces it for exchange and editing. GeoParquet replaces it for analytics at scale, and it plugs straight into the data engineering stack (DuckDB, Spark, data lakes).
 
