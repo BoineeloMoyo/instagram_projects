@@ -48,7 +48,6 @@ WHERE bbox.xmin > 10.45 AND bbox.xmax < 10.60 AND bbox.ymin > 52.22 AND bbox.yma
 - GeoParquet spec and tools: https://geoparquet.org/
 - GeoPackage standard: https://www.geopackage.org/
 
----
 
 ## 02. Raster & Multidimensional
 
@@ -83,7 +82,7 @@ ds.to_zarr("temperature.zarr", zarr_format=3, mode="w")   # xarray + zarr-python
 - COG overview: https://cogeo.org/
 - Cloud-Native Geospatial Formats Guide (COG and Zarr): https://guide.cloudnativegeo.org/
 
----
+
 
 ## 03. Point Clouds
 
