@@ -1,19 +1,6 @@
-# 🧇 WAFFLE: the exact prompt
+# WAFFLE: the exact prompt
 
 *From @codewithboi · Unusual data viz #10: the waffle chart*
-
-## How to use it
-
-1. **Get the data.** Go to [populationpyramid.net](https://www.populationpyramid.net), open a country, pick the year, and click **Download CSV** under the chart. Do this once per country. Name each file `Country-Year.csv`, for example `Germany-2025.csv`.
-2. **Turn on code execution.** In Claude, go to Settings and turn on **code execution and file creation**.
-3. **Paste the prompt.** Attach your CSVs, paste the prompt below and press enter.
-4. **Open your chart.** Download `waffle.html` and open it in your browser. Hover over the squares.
-
-**Want my exact chart?** Change nothing. The defaults in [brackets] build my version: Germany, Italy and Ireland, 2025, ages 45+.
-
-**Want your own version?** Only edit the parts in [brackets]. You can change the countries, the age cut-off, the colours or the title.
-
----
 
 ## The prompt (copy everything below this line)
 
