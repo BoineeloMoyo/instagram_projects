@@ -14,7 +14,6 @@ Part 1 gave you the mental model: columnar data, cloud-native access, spatial SQ
 | 05 | Tiles | MVT & MLT, PMTiles | MVT or MLT is what's inside, PMTiles is the box |
 | 06 | Spatial Indexes | H3 & S2, A5 & OGC API DGGS | Turn geometry into cell IDs, then join like normal data |
 
----
 
 ## 01. Vector Storage
 
