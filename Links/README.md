@@ -113,7 +113,7 @@ pdal translate survey.laz survey.copc.laz
 
 ## 04. OGC APIs
 
-![OGC APIs](assets/04-ogc-apis.svg)
+![OGC APIs](/assets/04-ogc-apis.svg)
 
 **Why it matters.** Files are great for bulk access. When data changes often, is huge, or needs filtering and computing on the server, you need an API. The OGC API family replaces the XML-heavy WMS, WFS and WPS with plain REST, JSON and OpenAPI: URLs you can open in a browser and responses any language can read. Clients like QGIS and GDAL work with them out of the box, so you don't have to design your own API.
 
@@ -138,11 +138,10 @@ curl "https://demo.pygeoapi.io/master/collections/lakes/items?f=json&limit=2"
 - OGC API overview and status of each standard: https://ogcapi.ogc.org/
 - pygeoapi, a Python server to try them all: https://pygeoapi.io/
 
----
 
 ## 05. Tiles
 
-![Tiles](assets/05-tiles.svg)
+![Tiles](/assets/05-tiles.svg)
 
 **Why it matters.** Web maps are fast because they never draw the whole world. The map is cut into a `z/x/y` pyramid: zoom 0 is one tile, and every zoom level splits each tile into four. Two questions decide your tile stack: how the data inside a tile is encoded (MVT or MLT), and how the tiles are packaged and served (PMTiles). Keep those two apart and the topic gets simple.
 
@@ -167,11 +166,10 @@ pmtiles show buildings.pmtiles
 - PMTiles docs and viewer: https://docs.protomaps.com/
 - MapLibre Tile specification: https://maplibre.org/maplibre-tile-spec/
 
----
 
 ## 06. Spatial Indexes
 
-![Spatial indexes](assets/06-spatial-indexes.svg)
+![Spatial indexes](/assets/06-spatial-indexes.svg)
 
 **Why it matters.** Spatial joins on raw geometry are expensive. A discrete global grid system (DGGS) splits the planet into cells with IDs at many resolutions. Convert points and polygons to cell IDs once, and spatial questions become ordinary `GROUP BY` and `JOIN` operations. That is how ride-hailing, delivery and telecom companies analyze billions of events, and it makes location data easy to use as features in ML models.
 
@@ -251,6 +249,5 @@ city-formats-lab/
 
 ---
 
-Part 3 is next: catalogs with STAC and real processing pipelines.
 
 **Follow [@codewithboi](https://www.instagram.com/codewithboi/) for the rest of the series.**
